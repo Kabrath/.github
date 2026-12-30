@@ -39,22 +39,17 @@
 
 <br>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/kabrath.svg" height="40" alt="Kabrath"><br>
-      <b>Kabrath, our technology</b><br>
-      The core we built and share across every product: inputs and outputs, ad markers, alerts, monitoring and the
-      control panel.
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/mcrbox.svg" height="40" alt="MCR Box"><br>
-      <b><a href="https://mcrbox.com">MCR Box</a>, the media engine</b><br>
-      Broadcast grade video processing on every server. It receives the feeds, encodes every quality and packages the
-      streams.
-    </td>
-  </tr>
-</table>
+<p align="center"><b>Every Fast Monkey product runs on two engines that work together.</b></p>
+
+<p align="center">
+  <a href="https://fastmonkey.tv"><img src="assets/card-core.svg" width="410" alt="Kabrath, the control engine in every product."></a>
+  <a href="https://mcrbox.com"><img src="assets/card-mcrbox.svg" width="410" alt="MCR Box, the media engine in every product. One signal comes in, every quality goes out."></a>
+</p>
+
+**Kabrath** runs the channel: inputs and outputs, ad breaks, alerts, monitoring and the control panel.
+**[MCR Box](https://mcrbox.com)** makes the picture: broadcast grade processing that receives the feeds, handles failover,
+encodes every quality, carries the SCTE-35 markers and packages the streams. Together they give every product the same
+proven base.
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -125,6 +120,6 @@ Each product runs with an MCR Box license key. Request yours in the installation
 <br>
 
 <p align="center">
-  <a href="https://fastmonkey.tv"><b>fastmonkey.tv</b></a><br>
-  <sub>Fast Monkey products are powered by <b>Kabrath</b> technology and the <a href="https://mcrbox.com"><b>MCR Box</b></a> media engine.</sub>
+  <a href="https://fastmonkey.tv"><img src="assets/kabrath.svg" height="30" alt="Kabrath"></a>&nbsp;&nbsp;&nbsp;<a href="https://mcrbox.com"><img src="assets/mcrbox.svg" height="30" alt="MCR Box"></a><br>
+  <sub><a href="https://fastmonkey.tv"><b>Fast Monkey</b></a> products are powered by the <b>Kabrath</b> control engine and the <a href="https://mcrbox.com"><b>MCR Box</b></a> media engine.</sub>
 </p>
