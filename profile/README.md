@@ -1,146 +1,123 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img alt="Fast Monkey. Technology that moves as fast as your content." src="assets/banner-light.png" width="100%">
-</picture>
+<a href="https://fastmonkey.tv">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/hero-phone.svg">
+    <img alt="Fast Monkey. Turn every signal into a monetization opportunity. Live video software for broadcasters, FAST channels, radio stations and creators." src="assets/hero.svg" width="100%">
+  </picture>
+</a>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SCTE--35-ad%20ready-f4a927?style=for-the-badge" alt="SCTE-35 ad ready">
-  <img src="https://img.shields.io/badge/HLS-adaptive%20bitrate-22d3ee?style=for-the-badge" alt="Adaptive HLS">
-  <img src="https://img.shields.io/badge/runs%20on-your%20servers-32b662?style=for-the-badge" alt="Runs on your servers">
-  <img src="https://img.shields.io/badge/built%20for-24%2F7-8b5cf6?style=for-the-badge" alt="Built for 24/7">
+  <a href="https://fastmonkey.tv"><img src="https://img.shields.io/badge/fastmonkey.tv-ff6a00?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://fastmonkey.tv/blog.html"><img src="https://img.shields.io/badge/Blog-2a2e3a?style=for-the-badge&logo=rss&logoColor=ffb000" alt="Blog"></a>
+  <a href="https://www.linkedin.com/company/fastmonkey/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://x.com/FastMonkeyTV"><img src="https://img.shields.io/badge/FastMonkeyTV-2a2e3a?style=for-the-badge&logo=x&logoColor=white" alt="Fast Monkey on X"></a>
 </p>
 
-## Who we are
+<h2 align="center">Four products for channels that never stop</h2>
 
-We build live video software for **TV broadcasters**, **FAST channels** and **content creators**.
+<p align="center">
+  <a href="https://fastmonkey.tv/fast-pass.html"><img src="assets/card-pass.svg" width="410" alt="Fast Monkey Pass. Your live feed, delivered and ready for ads. Available."></a>
+  <a href="https://fastmonkey.tv/fast-one.html"><img src="assets/card-one.svg" width="410" alt="Fast Monkey One. Professional playout, 24 hours a day. Available."></a>
+  <a href="https://fastmonkey.tv/fast-creator.html"><img src="assets/card-creator.svg" width="410" alt="Fast Monkey Creator. One channel, on every platform. Available."></a>
+  <a href="https://fastmonkey.tv/fast-station.html"><img src="assets/card-station.svg" width="410" alt="Fast Monkey Station. Your radio on video. In beta."></a>
+</p>
 
-Every Fast Monkey product is built on two engines that work together:
+| If you have | Use | And you get |
+|---|---|---|
+| A live feed with SCTE-35 markers | [**Pass**](https://fastmonkey.tv/fast-pass.html) | Adaptive HLS for every screen, with every ad marker kept in place |
+| A library and a channel to fill | [**One**](https://fastmonkey.tv/fast-one.html) | A 24/7 channel with programming grid, live inputs, graphics, ad breaks and program guide |
+| An audience on several platforms | [**Creator**](https://fastmonkey.tv/fast-creator.html) | One program on YouTube, Twitch, Facebook and more, with ad markers for FAST partners |
+| A radio station | [**Station**](https://fastmonkey.tv/fast-station.html) (beta) | Your radio on video, with commercial breaks detected from the playout you already use |
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+<h2 align="center">From your signal to the screen</h2>
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/flow-phone.svg">
+  <img alt="Live feeds, media libraries and radio studios go into the four Fast Monkey products, all built on Kabrath and MCR Box, and come out on TV, web, social networks and ad partners." src="assets/flow.svg" width="100%">
+</picture>
+
+<br>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/kabrath.svg" height="36" alt="Kabrath"><br>
-      <b>Kabrath</b>, our live video engine<br>
-      The shared core of every product: control of ingest and outputs, ad markers, alerts, monitoring and the
+      <img src="assets/kabrath.svg" height="40" alt="Kabrath"><br>
+      <b>Kabrath, our technology</b><br>
+      The core we built and share across every product: inputs and outputs, ad markers, alerts, monitoring and the
       control panel.
     </td>
     <td width="50%" valign="top">
-      <img src="assets/mcrbox.svg" height="36" alt="MCR Box"><br>
-      <b><a href="https://mcrbox.com">MCR Box</a></b>, the media engine<br>
-      Broadcast grade processing on every server: it receives the live feeds, encodes every quality and packages
-      the streams. Kabrath drives it, and its license activates each server.
+      <img src="assets/mcrbox.svg" height="40" alt="MCR Box"><br>
+      <b><a href="https://mcrbox.com">MCR Box</a>, the media engine</b><br>
+      Broadcast grade video processing on every server. It receives the feeds, encodes every quality and packages the
+      streams.
     </td>
   </tr>
 </table>
 
-Together they give every product the same proven base: reliable live ingest, adaptive streaming for every screen
-and ad markers that turn every break into revenue. Each product then adds the screens and workflow its users need.
+<img src="assets/divider.svg" width="100%" alt="">
 
-<br>
+<h2 align="center">On your server with one line</h2>
 
-## Our products
+**Pass**, for Linux ([guide, macOS included](https://fastmonkey.tv/fast-pass-install.html))
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <img src="assets/fast-pass.png" height="44" alt="Fast Pass"><br>
-      <h3>Fast Pass</h3>
-      <img src="https://img.shields.io/badge/available-32b662?style=flat-square" alt="Available"><br><br>
-      <b>Live delivery and ad monetization.</b><br>
-      Already have a feed with SCTE-35 markers? Fast Pass ingests your stream, keeps every marker and delivers
-      adaptive HLS to the world, ready for client side or server side ad insertion.
-      <ul>
-        <li>SCTE-35 passthrough</li>
-        <li>Adaptive HLS for every screen</li>
-        <li>SRT output for partners and platforms</li>
-        <li>Main and backup feeds with automatic failover</li>
-      </ul>
-    </td>
-    <td width="33%" valign="top">
-      <img src="assets/fast-one.png" height="44" alt="Fast One"><br>
-      <h3>Fast One</h3>
-      <img src="https://img.shields.io/badge/available-8b5cf6?style=flat-square" alt="Available"><br><br>
-      <b>Enterprise playout for 24/7 FAST channels.</b><br>
-      Schedule your library and live events into a channel that never stops, with the ad breaks,
-      graphics and guide data FAST platforms expect.
-      <ul>
-        <li>Day, week and month programming grid</li>
-        <li>Library plus two live inputs</li>
-        <li>SCTE-35 breaks and proof of play</li>
-        <li>EPG in XMLTV and JSON</li>
-        <li>HLS, SRT, RTMP and YouTube outputs</li>
-      </ul>
-    </td>
-    <td width="33%" valign="top">
-      <img src="assets/fast-creator.png" height="44" alt="Fast Creator"><br>
-      <h3>Fast Creator</h3>
-      <img src="https://img.shields.io/badge/coming%20soon-ff6a13?style=flat-square" alt="Coming soon"><br><br>
-      <b>Your 24/7 TV channel on social media.</b><br>
-      Turn your video library into round the clock programming, take over with your live feed whenever
-      you go on air and keep your audience all day long.
-      <ul>
-        <li>VoD schedule plus live</li>
-        <li>SCTE-35 ad breaks</li>
-        <li>Several platforms at once</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+```bash
+curl -fsSL https://fastmonkey.tv/install/pass.sh | sudo bash
+```
 
-<br>
+**One**, for Linux ([guide, macOS included](https://fastmonkey.tv/fast-one-install.html))
 
-## How Fast Pass works
+```bash
+curl -fsSL https://fastmonkey.tv/install/one.sh | sudo bash
+```
 
-From your feed to the viewer, with no playout and no reprocessing of your content.
+**Creator**, for Linux ([guide, macOS included](https://fastmonkey.tv/fast-creator-install.html))
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works-dark.png">
-  <img alt="Your live feed with SCTE-35 goes into Fast Pass, built on Kabrath and MCR Box, then to a CDN, ad insertion and viewers." src="assets/how-it-works-light.png" width="100%">
-</picture>
+```bash
+curl -fsSL https://fastmonkey.tv/install/creator.sh | sudo bash
+```
 
-The SCTE-35 markers in your feed become ads on mobile, web and Smart TV. Choose the insertion model that fits
-your distribution: **CSAI**, where the player fetches the ad from your ad server, or **SSAI**, where the ad is
-stitched into the stream for a seamless, TV like transition on any player.
+Each product runs with an MCR Box license key. Request yours in the installation guide and our team sends it by email.
+**Station** is in beta: [ask for access](https://fastmonkey.tv/fast-station.html) and we plan the installation with you.
 
-<br>
+<img src="assets/divider.svg" width="100%" alt="">
 
-## Why teams choose Fast Monkey
+<h2 align="center">Why teams choose Fast Monkey</h2>
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <img src="assets/icons/self-hosted.svg" width="32" alt=""><br>
       <b>Runs on your infrastructure</b><br>
-      One installer sets up the whole stack on your own server in minutes. Your content stays under your control.
+      Your servers, your content, your control.
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <img src="assets/icons/revenue.svg" width="32" alt=""><br>
-      <b>Every break becomes revenue</b><br>
-      Ad markers from your feed reach the stream intact, on every quality, ready for your ad server.
+      <b>Every break can earn</b><br>
+      SCTE-35 markers reach your ad partners intact.
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <img src="assets/icons/always-on.svg" width="32" alt=""><br>
       <b>Built for 24/7</b><br>
-      Main and backup feeds, automatic failover, and a channel that comes back on its own after a restart.
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/icons/monitoring.svg" width="32" alt=""><br>
-      <b>Broadcast grade monitoring</b><br>
-      Alerts, availability timeline, loudness to EBU R128 or ATSC A/85 and a full SCTE-35 event log.
+      Main and backup feeds, with automatic failover.
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
+      <img src="assets/icons/monitoring.svg" width="32" alt=""><br>
+      <b>You see it first</b><br>
+      Alerts, loudness and a full log of ad markers.
+    </td>
+    <td width="33%" valign="top">
       <img src="assets/icons/screens.svg" width="32" alt=""><br>
       <b>Ready for every screen</b><br>
-      Adaptive HLS for mobile, web, Smart TV and FAST platforms, delivered through your CDN.
+      Mobile, web, Smart TV and FAST platforms.
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <img src="assets/icons/licensing.svg" width="32" alt=""><br>
       <b>Simple licensing</b><br>
-      One MCR Box license per server, activated in seconds from the control panel.
+      One key per server, activated in the panel.
     </td>
   </tr>
 </table>
@@ -148,6 +125,6 @@ stitched into the stream for a seamless, TV like transition on any player.
 <br>
 
 <p align="center">
-  <img src="assets/kabrath.svg" height="28" alt="Kabrath">&nbsp;&nbsp;&nbsp;<img src="assets/mcrbox.svg" height="28" alt="MCR Box"><br>
-  <sub><b>Fast Monkey</b> products are powered by the <b>Kabrath</b> live video engine and the <a href="https://mcrbox.com"><b>MCR Box</b></a> media engine.</sub>
+  <a href="https://fastmonkey.tv"><b>fastmonkey.tv</b></a><br>
+  <sub>Fast Monkey products are powered by <b>Kabrath</b> technology and the <a href="https://mcrbox.com"><b>MCR Box</b></a> media engine.</sub>
 </p>

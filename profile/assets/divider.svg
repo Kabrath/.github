@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 60" width="1600" height="60" role="img" aria-label="">
+<title></title>
+<style>
+text { font-family:"FM",Inter,-apple-system,"Segoe UI",sans-serif; fill:#f2f3f7; }
+.n { font-variant-numeric:tabular-nums; }
+.m { fill:#a4abb8; }
+@keyframes blink { 0%,55% { opacity:1 } 56%,100% { opacity:.25 } }
+.air { animation:blink 1.6s infinite; }
+@keyframes sig { from { stroke-dashoffset:9 } to { stroke-dashoffset:-111 } } .sig { animation:sig 4.5s linear infinite; }
+@media (prefers-reduced-motion:reduce) { * { animation:none !important; } }
+</style>
+<defs><clipPath id="card"><rect width="1600" height="60" rx="0"/></clipPath></defs>
+<g clip-path="url(#card)">
+<path d="M0 30H560l18 -20 24 40 22 -46 26 52 20 -26H1600" fill="none" stroke="#8b8f9c" stroke-opacity=".35" stroke-width="3" stroke-linejoin="round"/><path class="sig" d="M0 30H560l18 -20 24 40 22 -46 26 52 20 -26H1600" pathLength="100" fill="none" stroke="#ff6a00" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 111"/>
+</g>
+</svg>
